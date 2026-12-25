@@ -1,0 +1,4 @@
+<resources>
+  <string name="app_name">Genta</string>
+  <string name="accessibility_description">আপনি কাজ চালালে Genta স্ক্রিনের দৃশ্যমান লেখা পড়ে আপনার হয়ে ট্যাপ বা টাইপ করে। পাসওয়ার্ড স্ক্রিন ও ব্যাংকিং অ্যাপে এটি থেমে যায়।</string>
+</resources>

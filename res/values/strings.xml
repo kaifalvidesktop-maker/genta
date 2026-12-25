@@ -1,0 +1,4 @@
+<resources>
+  <string name="app_name">Genta</string>
+  <string name="accessibility_description">Genta reads the visible text on your screen and taps or types for you when you ask it to run a task. It stops on password screens and in banking apps.</string>
+</resources>
