@@ -55,7 +55,9 @@ class RulesTest {
         assertEquals("", click.text)
         assertEquals("hi", click.thought)
         assertEquals("", ok("action" to "enter", "id" to 1, "text" to "safe").action!!.text)
-        assertEquals("ok", ok("action" to "done", "text" to "ok", "notes" to "n\u200B1\u0000").action!!.notes)
+        val done = ok("action" to "done", "text" to "ok", "notes" to "n\u200B1\u0000").action!!
+        assertEquals("ok", done.text)
+        assertEquals("n1", done.notes)
     }
     @Test fun invisibleCharactersAreRemovedFromText() = assertEquals("hi", ok("action" to "type", "id" to 1, "text" to "h\u200Bi").action!!.text)
     @Test fun retryAfterIsHonoured() = assertEquals(30000L, RetryPolicy.delayMs(0, 30))
